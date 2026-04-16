@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Template Float</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="./estilos/estilo.css">
+<link rel="stylesheet" href="./estilos/flexboxgrid.min.css">
+<meta name="viewport" content="width-device-width, initial-scale=1">
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+<script type="text/javascript">
+    function muestra(capa) {
+        var capas = document.getElementsByTagName("div")
+        for(var i=0; i<capas.length; i++) {
+        if(capas[i].className == "articulo visible")
+        capas[i].className = "articulo oculto";
+        }
+        var elemento = document.getElementById(capa);
+        elemento.className = "articulo visible";
+    }
+
+</script>
+</head>
+<body>
+    <div class="container">
+     <header class="row">
+        <div class="col-xs-12">
+            <h2 class="header">Cities</h2>
+        </div>
+        
+     </header>
+    <section class="row">
+        <div class="col-xs-12 col-md-3">
+    <nav>
+        <div class="nav">
+        <ul>
+            <li><a href="#" onclick="muestra('arti1')">London</a></li>
+            <li><a href="#" onclick="muestra('arti2')">Paris</a></li>
+            <li><a href="#" onclick="muestra('arti3')">Tokyo</a></li>
+        </ul>
+        </div>
+    </nav>
+    </div>
+    <div class="col-xs-12 col-md-9">
+    <article>
+        <div id="arti1" class="articulo visible">
+        <h1>London</h1>
+            <p>London is the capital city of England. It is the most populous city in the  United Kingdom, with a metropolitan area of over 13 million inhabitants.</p>
+        <p>Standing on the River Thames, London has been a major settlement for two millennia, its history going back to its founding by the Romans, who named it Londinium.</p>
+        </div>
+    </article>
+    
+    
+        <article>
+        <div id="arti2" class="articulo oculto">
+        <h1>Paris</h1>
+            <p>Manchester is the capital city of England. It is the most populous city in the  United Kingdom, with a metropolitan area of over 13 million inhabitants.</p>
+        <p>Standing on the River Thames, London has been a major settlement for two millennia, its history going back to its founding by the Romans, who named it Londinium.</p>
+        </div>
+
+        <article>
+        <div id="arti3" class="articulo oculto">
+        <h1>Tokyo</h1>
+            <p>Liverpool is the capital city of England. It is the most populous city in the  United Kingdom, with a metropolitan area of over 13 million inhabitants.</p>
+        <p>Standing on the River Thames, London has been a major settlement for two millennia, its history going back to its founding by the Romans, who named it Londinium.</p>
+        </div>
+
+    </article>
+    </div>
+    </section>
+
+    <footer class="row">
+        <div class="col-xs-12">
+        <div class="footer">
+    <p>Footer</p>
+    </div>
+    </div>
+    </footer>
+  </div>
+</body>
+</html>
